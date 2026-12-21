@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SQL Server database files
+*.bak
+*.mdf
+*.ldf
+*.ndf
+
+# Local configuration and credentials
+.env
+.env.*
